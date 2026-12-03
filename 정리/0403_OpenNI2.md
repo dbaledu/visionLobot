@@ -1,4 +1,208 @@
 
+관련 내용
+- OpenNI2
+- OpenNI2 API
+- Astra 3D 카메라 
+- Astra 카메라 연결과 속성 제어
+-  [[0402_통신프로토콜]]
+- [[0406_프로세스, 스레드 관리]]
+
+
+referer
+- [githu OpenNI2](https://github.com/structureio/OpenNI2)
+- [OpenNI2](https://structure.io/openni/)
+## OpenNI2
+
+- OpenNI : Open Natural Interaction(개방형 자연스러운 상호작용)
+- OpenNI2는 제조사가 다른 3D 카메라도 동일한 API로 사용할 수 있도록 설계된 **공통 프레임워크 => 공통 인터페이스(API)**
+- OpenNI의 **기본 API는 공통**이지만, 카메라를 실제로 연결하고 제어하는 **드라이버와 확장 SDK는 제조사마다 다를 수** 있습니다. 
+- 제조사별 드라이버가 OpenNI2의 드라이버 인터페이스를 구현하면 공통 API를 사용할 수 있습니다.
+- 카메라, 깊이 센서 등의 입력을 이용해 사람과 기계가 자연스럽게 상호작용할 수 있도록 지원하는 미들웨어 및 API
+
+![[openni02.png]]
+
+
+### 제조사별 SDK와 드라이버
+
+모든 카메라 제조사가 OpenNI SDK를 제공하는 것은 아닙니다.  
+대표적인 사례를 비교해 보겠습니다.
+
+| 제조사        | 카메라             | SDK / 개발 방식          |        |
+| ---------- | --------------- | -------------------- | ------ |
+| Orbbec     | Astra           | **OpenNI2** SDK      |        |
+| Orbbec     | Gemini, Femto 등 | **Orbbec** SDK       | 자체 SDK |
+| PrimeSense | Carmine 등       | OpenNI / **OpenNI2** |        |
+| Intel      | RealSense       | **librealsense SDK** | 자체 SDK |
+| Microsoft  | Kinect          | **Kinect SDK**       | 자체 SDK |
+
+![[openni01.png]]
+
+
+### openni 모듈 
+
+```python
+from openni import openni2
+from openni import _openni2 as c_api
+```
+
+
+
+![[Pasted image 20261111153619.png]]
+`pyorbbecsdk`와 `openni2`는 카메라를 제어하는 서로 다른 Python 접근 방식입니다.
+
+## 세 가지 비교
+
+| 구분    | pyorbbecsdk    | openni2        | _openni2          |
+| ----- | -------------- | -------------- | ----------------- |
+| 성격    | Orbbec 전용 SDK  | OpenNI2 래퍼     | 저수준 모듈            |
+| 개발 기반 | C++ / pybind11 | Python         | 네이티브 API 바인딩      |
+| 역할    | 카메라 제어         | 카메라 제어         | 저수준 기능 제공         |
+| 주요 대상 | Orbbec 카메라     | OpenNI2 호환 카메라 | OpenNI2 API       |
+| 사용 방식 | 직접 사용          | 직접 사용          | 주로 openni2와 함께 사용 |
+특히 pyorbbecsdk v2는 기존 OpenNI 프로토콜 장치를 지원하지 않습니다. 따라서 카메라 모델과 펌웨어에 따라 SDK를 선택해야 합니다
+
+- `pyorbbecsdk` : Orbbec 전용 카메라 제어 도구
+- `openni2` : OpenNI2 표준 인터페이스를 Python에서 사용하기 위한 래퍼
+- `_openni2` : openni2가 사용하는 저수준 API 모듈
+
+
+
+---
+
+
+## OpenNI 함수
+
+### 클래스 다이아그램
+
+![[OpenNI-diagram.png]]
+
+
+OpenNI2는 카메라와 같은 3D 센서 장치를 제어하기 위한 SDK이며, 크게 다음과 같은 기능으로 구성됩니다.
+
+1. **Device** : 센서 장치 연결 및 정보 관리.                   <-- 카메라 장치 자체를 관리
+2. **VideoStream** : Color, Depth, IR 영상 스트림 관리    <-- 카메라의 데이터 전송을 관리
+3. **VideoFrame** : 카메라에서 받은 프레임 데이터 관리  <-- 실제로 전달 받은 한 장의 프레임
+4. **VideoMode** : 해상도, FPS, 픽셀 포맷 관리              <-- 영상의 해상도, FPS, 픽셀 형식
+5. **SensorInfo** : 센서 지원 정보 관리
+6. **DeviceInfo** : 연결된 장치 정보 관리
+
+### **2. 핵심 클래스별 멤버 정리**
+
+#### **① Device 클래스**
+
+카메라 장치 자체를 관리합니다.
+
+|구분|멤버|역할|
+|---|---|---|
+|변수|`_handle`|장치 핸들|
+|함수|`open()`|장치 연결|
+|함수|`close()`|장치 연결 해제|
+|함수|`has_sensor()`|센서 지원 여부|
+|함수|`create_stream()`|영상 스트림 생성|
+|함수|`get_sensor_info()`|센서 정보 조회|
+|함수|`get_device_info()`|장치 정보 조회|
+|함수|`get_property()`|장치 속성 조회|
+|함수|`set_property()`|장치 속성 설정|
+
+#### **② VideoStream 클래스**
+
+카메라에서 Color, Depth, IR 데이터를 가져오는 핵심 클래스입니다.
+
+|구분|멤버|역할|
+|---|---|---|
+|변수|`_handle`|스트림 핸들|
+|변수|`device`|연결된 장치|
+|변수|`sensor_info`|센서 정보|
+|함수|`create()`|스트림 생성|
+|함수|`start()`|스트림 시작|
+|함수|`stop()`|스트림 정지|
+|함수|`close()`|스트림 종료|
+|함수|`read_frame()`|프레임 읽기|
+|함수|`get_video_mode()`|영상 설정 조회|
+|함수|`set_video_mode()`|영상 설정 변경|
+|함수|`get_sensor_info()`|센서 정보 조회|
+|함수|`register_new_frame_listener()`|새 프레임 콜백 등록|
+
+#### **③ VideoFrame 클래스**
+
+카메라에서 읽어온 하나의 영상 프레임을 표현합니다.
+
+|변수|의미|
+|---|---|
+|`data`|실제 픽셀 데이터|
+|`timestamp`|프레임 타임스탬프|
+|`frameIndex`|프레임 번호|
+|`width`|영상 너비|
+|`height`|영상 높이|
+|`videoMode`|영상 설정 정보|
+
+#### **④ VideoMode 클래스**
+
+영상 스트림의 설정 정보를 표현합니다.
+
+|변수|의미|
+|---|---|
+|`pixelFormat`|픽셀 형식|
+|`resolutionX`|가로 해상도|
+|`resolutionY`|세로 해상도|
+|`fps`|초당 프레임 수|
+
+#### **⑤ SensorInfo 클래스**
+
+센서가 지원하는 영상 모드 정보를 제공합니다.
+
+|변수|의미|
+|---|---|
+|`sensorType`|DEPTH / COLOR / IR|
+|`videoModes`|지원 가능한 영상 모드 목록|
+
+#### **⑥ DeviceInfo 클래스**
+
+연결된 장치의 식별 정보를 제공합니다.
+
+| 변수             | 의미         |
+| -------------- | ---------- |
+| `uri`          | 장치 식별 주소   |
+| `vendor`       | 제조사        |
+| `name`         | 장치 이름      |
+| `usbVendorId`  | USB 제조사 ID |
+| `usbProductId` | USB 제품 ID  |
+
+**실제 Python 코드**
+
+```python
+from openni import openni2
+
+# 1. SDK 초기화
+openni2.initialize()
+
+# 2. 장치 객체 생성
+device = openni2.Device.open_any()
+
+# 3. Depth 스트림 생성
+depth_stream = device.create_depth_stream()
+
+# 4. 스트림 시작
+depth_stream.start()
+
+# 5. 프레임 읽기
+frame = depth_stream.read_frame()
+
+# 6. 프레임 데이터 접근
+data = frame.get_buffer_as_uint16()
+
+# 7. 스트림 종료
+depth_stream.stop()
+depth_stream.close()
+
+# 8. 장치 종료
+device.close()
+
+# 9. SDK 종료
+openni2.unload()
+```
+
+
 ### **1. 모듈 레벨 전역 함수 (Global Functions)**
 
 | 함수 이름                                                                          | 용도 설명                                                                                                        |
@@ -15,7 +219,7 @@
 | **`get_log_filename()`**                                                       | OpenNI2가 현재 작성하고 있는 로그 파일의 전체 경로와 이름을 반환합니다.                                                                 |
 | **`configure_logging(directory=None, severity=None, console=None)`**           | 로그 저장 디렉토리, 로그 심각도(0: Verbose, 1: Info, 2: Warning, 3: Error), 콘솔 출력 여부를 설정합니다.                              |
 
-### **주요 클래스 및 메서드 (Class Methods)**
+### **2. 주요 클래스 및 메서드 (Class Methods)**
 
 #### **(1) `Device` 클래스 (카메라/센서 장치 제어)**
 
@@ -108,3 +312,7 @@
 - `on_disconnected(devinfo)`: 장치 연결이 끊겼을 때 호출되는 콜백
 - `on_state_changed(devinfo, state)`: 장치 상태가 변경되었을 때 호출되는 콜백
 - `unregister()`: 리스너 등록을 해제합니다.
+
+
+
+---

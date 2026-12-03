@@ -1,14 +1,14 @@
 
+### 수업 개요
 
+##### 수업목표
+- Astra(Orbbec Depth sensor)  연결
 
-## 수업목표
-- Astra(Orbbec Depth sensor)  연결테스트
-
-## 실습파일
+##### 실습파일
 - as1109.py  : Astra 카메라 연결
-- as1109_2.py ; 
+- as1109_2_eventHandler.py : 
 
-### 참고사이트
+##### 참고사이트
 https://www.orbbec.com/resources/
 [OrbbecSDK python 기반 manual](https://orbbec.github.io/pyorbbecsdk/)
 [github openni python](https://github.com/severin-lemaignan/openni-python/tree/master)
@@ -16,29 +16,7 @@ https://www.orbbec.com/resources/
 [github docu](https://github.com/orbbec/OrbbecSDK_v2)
 
 
-### [Orbbec 3D 카메라](https://www.orbbec.com/kr/home/?utm_source=chatgpt.com)
-- 색상 정보뿐 아니라 픽셀별 거리(Depth) 정보도 획득 가능
-- **Orbbec(오르벡, 오브벡)**은 중국의 3D 비전 및 AI 카메라 전문 기업
-- Astra : 구조광 기반 3D 깊이 카메라
-
-#### 자율주행 로봇에서의 활용
-
-현재 공부하고 있는 Jetson Nano 및 AMR/AGV 분야와도 관련이 깊습니다.
-
-|활용 분야|역할|
-|---|---|
-|거리 측정|카메라와 장애물 사이의 거리 계산|
-|장애물 감지|사람, 물체, 벽 등의 3D 위치 파악|
-|SLAM|주변 환경의 3D 정보 수집|
-|로봇 주행|장애물 회피 및 경로 계획|
-|객체 인식|RGB 영상과 Depth 정보 결합|
-
-핵심 차이점
-
-- 일반 RGB 카메라: 물체의 색상과 형태를 촬영
-- Orbbec 3D 카메라: 색상 정보뿐 아니라 픽셀별 거리(Depth) 정보도 획득 가능
-
-#### ASTRA  연결
+### ASTRA  연결
 
 1. USB 로 카메라 연결하고 장치관리자 확인
 	- 카메라를 연결한 뒤 [윈도우 장치 관리자(Device Manager)]를 열어 기타 장치에 새로운 하드웨어가 인식되었는지 확인
@@ -65,24 +43,7 @@ https://www.orbbec.com/resources/
 	- C언어로 되어 있고 초창기 버전
 	- 이전버전은 파이썬 샘플은 없음
 
-
-
-![[1109_03.png]]
-
-주요 구성 요소는 다음과 같습니다.
-
-| 구성 요소            | 역할                    |               |       |
-| ---------------- | --------------------- | ------------- | ----- |
-| **RGB Camera**   | 일반 **컬러** 영상 촬영       |               | 칼라    |
-| **IR Projector** | **적외선 패턴**을 물체에 투사    | Infrared(적외선) | IR 패턴 |
-| **IR Camera**    | 물체에 반사된 적외선 **패턴 촬영** |               | IR 수신 |
-| Depth Processor  | 거리(Depth) 계산          |               |       |
-| USB Interface    | PC 또는 Jetson으로 데이터 전송 |               |       |
-| Microphone       | 마이크 2개 내장. 음성 명령 수집   |               |       |
-![[Pasted image 20261109095142.png|607]]
-
-
-#### python 3.11 가상환경 실행
+### python 3.11 가상환경 실행
 
 ```shell
 # python 3.11 설치
@@ -108,22 +69,6 @@ python -m pip install --upgrade pip
 # 필요한 패키지 설치
 pip install numpy opencv-python openni
 ```
-
-
-#### 참고
-dll : dynamic linking library
-lib : 윈도우 정적 라이브러리
-so : shared Object
-![[1109_01.png|530]]
-
-## Linux와 Windows의 라이브러리 확장자 정리
-
-| 구분       | Windows                       | Linux                                                       |                 |
-| -------- | ----------------------------- | ----------------------------------------------------------- | --------------- |
-| 실행 파일    | `.exe`                        | 실행 권한이 있는 바이너리                                              |                 |
-| 동적 라이브러리 | `.dll` (Dynamic Link Library) | `.so` (shared object)<br>`/usr/lib`, `/usr/local/lib` 등에 저장 | 프로그램 실행 단계에서 사용 |
-| 정적 라이브러리 | `.lib` (Library)              | `.a`                                                        | 개발 및 링크 단계에서 사용 |
-| 헤더 파일    | `.h`, `.hpp`                  | `.h`, `.hpp`                                                |                 |
 
 
 ### as1109.py
@@ -167,9 +112,7 @@ print('OpenNI2 모듈 해제')
 ```
 
 
-UART  시리얼 통신
-
-#### as1109_2.py
+### as1109_2.py
 
 ```python
 #-----------------------------
@@ -294,28 +237,3 @@ if __name__ == '__main__':
     main()
 ```
 
-##### 패키지 
-```python
-from openni import openni2
-from openni import _openni2 as c_api
-```
-
-
-
-![[Pasted image 20261111153619.png]]
-`pyorbbecsdk`와 `openni2`는 카메라를 제어하는 서로 다른 Python 접근 방식입니다.
-
-## 세 가지 비교
-
-| 구분    | pyorbbecsdk    | openni2        | _openni2          |
-| ----- | -------------- | -------------- | ----------------- |
-| 성격    | Orbbec 전용 SDK  | OpenNI2 래퍼     | 저수준 모듈            |
-| 개발 기반 | C++ / pybind11 | Python         | 네이티브 API 바인딩      |
-| 역할    | 카메라 제어         | 카메라 제어         | 저수준 기능 제공         |
-| 주요 대상 | Orbbec 카메라     | OpenNI2 호환 카메라 | OpenNI2 API       |
-| 사용 방식 | 직접 사용          | 직접 사용          | 주로 openni2와 함께 사용 |
-특히 pyorbbecsdk v2는 기존 OpenNI 프로토콜 장치를 지원하지 않습니다. 따라서 카메라 모델과 펌웨어에 따라 SDK를 선택해야 합니다
-
-- `pyorbbecsdk` : Orbbec 전용 카메라 제어 도구
-- `openni2` : OpenNI2 표준 인터페이스를 Python에서 사용하기 위한 래퍼
-- `_openni2` : openni2가 사용하는 저수준 API 모듈

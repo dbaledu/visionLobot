@@ -33,9 +33,13 @@ MobaXterm 연결
 Session -> SSH 탭 -> Remote host 에 IP 입력 -> specify username 체크하고 입력
  - colab 처럼 필요한 라이브러리 모두 설치된 이미지임
 
-2. openni 패키지 설치
+2. **Astra 전용 OpenNI2 SDK 설치** 
 
 	1. 다운로드 :  https://www.orbbec.com/developers/openni-sdk/
+```shell
+ wget -O openni2.zip wget https://dl.orbbec3d.com/dist/openni2/v2.3.0.86-beta6/Orbbec_OpenNI_v2.3.0.86-beta6_linux_release.zip?_gl=1*bz07xe*_gcl_au*MTIxOTY1NTE0LjE3OTQxODQ0MjE.
+```
+
 	2. 파일명 : Orbbec_OpenNI_v2.3.0.86-beta6_linux_release.zip
 	3. 압축을 풀면
 	      - OpenNI_2.3.0.86_202210111146_4c8f5aa4_beta6_rpi_arm.zip
@@ -43,6 +47,8 @@ Session -> SSH 탭 -> Remote host 에 IP 입력 -> specify username 체크하고
 	      - OpenNI_2.3.0.86_202210111155_4c8f5aa4_beta6_a311d_arm64.zip
 	      - 어떤 CPU/기기용으로 컴파일했는지 구분함. 파일명 끝부분이 대상 플랫폼을 나타냅니다.
 	      - a311d_arm64 파일을 보드로 이동
+	      - **Jetson Nano용 Linux ARM64 패키지** 선택
+
 	4. 보드에서 압축해제하고 폴더명 변경
 
 ```shell
@@ -50,6 +56,16 @@ $ sudo apt install unzip
 $ unzip OpenNI_2.3.0.86_202210111155_4c8f5aa4_beta6_a311d_arm64.zip
 $ mv  OpenNI_2.3.0.86_202210111155_4c8f5aa4_beta6_a311d_arm64/  OpenNI_2.3.0  
 ```
+
+	5. 설치 스크립트 권한 변경
+```shell
+# 권한문제 발생  -> 실행권한 부여하여 install.sh 실행
+$ cd OpenNI_2.3.0/rules    # <-- work 폴더에서 실행함.
+$ sudo chmod 755 install.sh 
+$ sudo ./install.sh
+usb rules file install at /etc/udev/rules.d/558-orbbec-usb.rules
+```
+
 
 3. 카메라 센서 연결
 ```shell
@@ -70,6 +86,10 @@ Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 4. openni 패키지 설치
 
 ```shell
+# openni 패키지 설치 여부 확인
+$ pip show openni
+
+# openni 패키지 설치
 $ pip install openni
 ```
 
@@ -77,12 +97,7 @@ $ pip install openni
 		- as1109.py 복사
 		- 탐색기창에서 더블클릭하면 편집창이 열림
 		- 소스에서 OPENNI_PATH 경로 수정 'OPENNI_2.3.0/samples/bin'
-
 ```shell
-# 권한문제 발생  -> 실행권한 부여하여 install.sh 실행
-$ cd OpenNI_2.3.0/rules    # <-- work 폴더에서 실행함.
-$ chmod 755 install.sh 
-$ ./install.sh
 $ cd ../..
 $ sudo python3 as1109.py
 ```
@@ -170,9 +185,6 @@ Description:    Ubuntu 18.04.6 LTS
 Release:        18.04
 Codename:       bionic
 
-# JetPack 버전
-$ cat /etc/nv_tegra_release   # dpkg -l | grep nvidia-jetpack
-R32 (release), REVISION: 7.1, GCID: 29818004, BOARD: t210ref, EABI: aarch64, DATE: Sat Feb 19 17:05:08 UTC 2022
 
 ```
 

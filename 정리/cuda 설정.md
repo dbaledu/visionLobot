@@ -22,7 +22,7 @@ python -m pip install torch torchvision torchaudio --index-url https://download.
 python.exe -m pip install --upgrade pip
 
 # 라이브러리 설치
-python -m pip install opencv-python Pillow numpy  tqdm matplotlib
+python -m pip install opencv-python Pillow numpy  tqdm matplotlib  ultralytics
 
 # 가상환경 비활성화
 deactivate

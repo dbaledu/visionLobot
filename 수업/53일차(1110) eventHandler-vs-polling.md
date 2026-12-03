@@ -124,21 +124,7 @@ if __name__ == '__main__':
 ```
 
 
-![[Pasted image 20261110121204.png|621]]
-![[Pasted image 20261110121223.png]]
 
-
-### **2. 단계별 파이프라인 상세 설명**
-
-|단계|파이프라인 작업|코드 예시 (`OpenNI2`)|역할 및 주의점|
-|---|---|---|---|
-|**① 초기화**|드라이버 및 C 코어 라이브러리 로드|`openni2.initialize(OPENNI_PATH)`|센서 드라이버(`OpenNI2/Drivers`) 인식|
-|**② 디바이스 오픈**|물리적 카메라와 통신 채널 열기|`device = openni2.Device.open_any()`|USB 포트에 연결된 Astra 카메라 오픈|
-|**③ 스트림 생성**|특정 센서(Color, Depth, IR) 스트림 객체 생성|`color_stream = device.create_color_stream()`|컬러 센서 또는 깊이 센서 전용 채널 확보|
-|**④ 모드 설정 & 시작**|해상도, FPS, 픽셀 포맷 세팅 후 전송 시작|`color_stream.set_video_mode(...)`  <br>`color_stream.start()`|카메라 하드웨어에 비디오 전송 트리거|
-|**⑤ 프레임 수신**|스트림으로부터 이미지 프레임 캡처|**폴링**: `wait_for_any_stream()` + `read_frame()`  <br>**이벤트**: `on_new_frame(stream)`|데이터 도착 감지 및 원시 버퍼 수신|
-|**⑥ 데이터 변환 및 처리**|C 버퍼 → 파이썬 데이터/영상 처리|`buffer = frame.get_buffer_as_triplet()` 또는  <br>`np.frombuffer()` → `cv2.imshow()`|OpenCV/NumPy 연동 및 비전 알고리즘 적용|
-|**⑦ 리소스 정리**|역순으로 안전하게 해제|`stream.stop()` → `stream.close()` →  <br>`device.close()` → `openni2.unload()`|메모리 누수 및 USB 장치 락(Lock) 방지|
 
 ---
 
