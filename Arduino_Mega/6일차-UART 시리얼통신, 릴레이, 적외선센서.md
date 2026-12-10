@@ -20,8 +20,14 @@ Mega 2560 데이터시트 227페이지 참조(확인)
 
 ### **UART 기반의 비동기 직렬 통신(Serial Communication)**
 
+보드는 USB 케이블을 통해 컴퓨터로 텍스트를 보낼 수 있습니다.  **시리얼 모니터**에 보드가 보내는 내용이 표시됩니다.
+
+baud rate : 초당 비트수
+
+9600비트
+
 ```c
-Serial.begin(9600);      // baud rate 맞추기
+Serial.begin(9600);      // baud rate 맞추기 초당 9600비트 속도로 컴퓨터와 연결
 
 //char 받아서 write, print로 출력
 if( Serial.available() ) {   수신 버퍼에 저장된 데이터의 바이트 수
@@ -56,6 +62,28 @@ if( Serial.available() ) {   수신 버퍼에 저장된 데이터의 바이트 �
 - switch-case를 사용해서 MEGA 데이터 수신처리를 해주세요.
 
 
+##### 개별실습
+
+**오버플로우 테스트**
+
+```C
+int count = 0;
+
+
+void setup() {
+  Serial.begin(9600);
+}
+
+void loop() {
+  count = count + 1000;
+  Serial.println(count);
+  delay(50);
+}
+```
+
+```c
+Serial.println(1.5, 3);   // 두 번째 숫자는 소수점 뒤에 표시할 자릿수
+```
 ### 실습1
 
 - 아두이노 보드에서 PC로 데이터 전송
