@@ -20,6 +20,12 @@ Mega 2560 데이터시트 227페이지 참조(확인)
 
 ### **UART 기반의 비동기 직렬 통신(Serial Communication)**
 
+- UART (Universal Asynchronous Receiver-Transmitter)
+- TTL (Transistor-Transistor Logic) : 
+	- 그 데이터를 전기 신호(`0`과 `1`)로 보낼 때 몇 볼트(보통 0V와 3.3V/5V)를 쓸지 정하는 **전압 규격**의 이름. 
+	- 신호의 `0(Low)`과 `1(High)`을 나타내는 전압 기준. 
+	- 보통 **Low는 0V**, **High는 3.3V 또는 5V**를 씁니다
+
 보드는 USB 케이블을 통해 컴퓨터로 텍스트를 보낼 수 있습니다.  **시리얼 모니터**에 보드가 보내는 내용이 표시됩니다.
 
 baud rate : 초당 비트수

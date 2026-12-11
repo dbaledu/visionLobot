@@ -9,7 +9,30 @@
 ## 수업목표
 
 - Ardunino Mega 2560 (ATega 2560 MCU 내장)   > 상위버전 STM
-	-  아트메가 2560 MCU    
+	-   ATMega 2560 MCU    
+
+
+## 개발키트 구성품
+
+- Mega2560 보드
+- 저항
+- LED
+- 버튼 - 택트 스위치 
+- CDS 센서 - 조도
+- 포토다이오드(적외선 LED) - 적외선 발신
+- 포토트랜지스터 - 적외선 수신
+- 세라믹 커패시터 100nF - 
+- 3461AS - 7segment
+- 1602 LCD - 데이터버스 캐릭터 LCD
+- 가변저항 10KΩ
+- PNP 트랜지스터
+- L293D
+- L293D 모터 드라이버
+- DC 모터
+- 미니 릴레이 모듈
+- MAX7219 - 도트 매트릭스
+
+
 
 
 ### Arduino Mega 2560
@@ -18,19 +41,41 @@
 ![[Pasted image 20261210101614.png|522]]
 
 
+### ATMega 2560 MCU 
 
-- 데이터시트 : https://docs.arduino.cc/resources/datasheets/A000067-datasheet.pdf
-
-![[Pasted image 20261210102428.png]]
-
-## MCU
+**MCU**
+- ==**Microcontroller Unit(마이크로컨트롤러 유닛)**의 약자==로, CPU(중앙처리장치), 메모리(RAM·플래시 등), 입출력(I/O) 장치 등을 단일 칩에 담은 초소형 제어용 컴퓨터
   - 전기 제어
  - 5V
 
-디지털과 아날로그
+**데이터시트**
+
+https://docs.arduino.cc/resources/datasheets/A000067-datasheet.pdf
+
+![[Pasted image 20261210102428.png]]
+
+
+
+
+**GPIO**
+- General Purpose Input Output
+- 입력 : 버튼, 스위치.  MCU입장에서 받는 신호
+- 출력 : LED, 센서
+
+
+**펌웨어**
+- 하드웨어 장치가 어떻게 동작하는지 알려주는 프로그램
+- 하드웨어 안에 들어 있는 소프트웨어
+- 컴퓨터에 운영체제가 있듯이 전자장체에도 하드웨어를 제어하는 프로그램이 필요
+- 아두이노 펌웨어는 사용자 프로그램을 실행하여 LED 켜거나 센서 값을 읽고 모터를 제어
+
+
+**디지털과 아날로그**
+
 - 디지털 : 0과 1
 
-## 아두이노 IDE 설치와 사용법
+
+## 아두이노 IDE 툴 설치와 사용법
 
 
 1. 다운로드 : https://docs.arduino.cc/software/ide/
@@ -55,20 +100,10 @@ File -> Preferences -> font size, thema, verbose 설정
 
 ![[Pasted image 20261203094405.png]]
 
-Ctrl + T  : 인덴트( 들여쓰기 정리 )
+**단축키**
 
+- Ctrl + T  : 인덴트( 들여쓰기 정리 )
 
-## GPIO
-- General Purpose Input Output
-- 입력 : 버튼, 스위치.  MCU입장에서 받는 신호
-- 출력 : LED, 센서
-
-
-**펌웨어**
-- 하드웨어 장치가 어떻게 동작하는지 알려주는 프로그램
-- 하드웨어 안에 들어 있는 소프트웨어
-- 컴퓨터에 운영체제가 있듯이 전자장체에도 하드웨어를 제어하는 프로그램이 필요
-- 아두이노 펌웨어는 사용자 프로그램을 실행하여 LED 켜거나 센서 값을 읽고 모터를 제어
 
 
 ### 전압, 전류와 저항
@@ -164,6 +199,7 @@ I = 5 - 1.8
 
 
 ### 실습: 입력신호(버튼) 회로 구성
+
 - 노이즈 제거 -> 풀업, 풀다운 
 - 실무에서는 풀업 저장을 많이 사용
 - 풀다운 : 누르면 HIGH ,  안누르면 LOW  -> LED 밝기가 애매함  -> 풀다운을 사용함.
