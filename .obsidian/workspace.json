@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "316cf98a655d9fe8",
+        "id": "68304e9e111d6597",
         "type": "tabs",
         "children": [
           {
-            "id": "8c75e566b23a25f8",
+            "id": "40a97ff1fd66a69c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "수업_아두이노/기타 소자.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "새 탭"
+              "title": "기타 소자"
             }
           }
         ]
@@ -51,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "path:\"수업/\" ",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -76,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 295.5
+    "width": 396.8333435058594
   },
   "right": {
     "id": "753b42f02940f557",
@@ -181,10 +185,16 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "8868ec2bc070afe0",
+  "active": "40a97ff1fd66a69c",
   "lastOpenFiles": [
+    "수업_아두이노/8일차- 자이로_가속도센서, 블루투스 통신.md",
+    "수업_아두이노/7일차-도트매트릭스.md",
+    "수업/50일차(1105) 잭슨나노 개발환경 구축.md",
+    "수업/05일차(0828)-python.md",
+    "수업/04일차(0827)- python loop.md",
+    "수업/03일차(0826)-python.md",
+    "수업/02일차(0826)-자율공정, colab, python.md",
     "수업_아두이노/images/Pasted image 20261214145608.png",
-    "수업_아두이노/7일차- 자이로_가속도센서, 블루투스 통신.md",
     "수업_아두이노/images/Pasted image 20261214161052.png",
     "수업_아두이노/images/Pasted image 20261214161019.png",
     "수업_아두이노/images/Pasted image 20261214160957.png",
@@ -202,9 +212,7 @@
     "수업_아두이노/images/Pasted image 20261213003416.png",
     "수업_아두이노/6일차-UART 시리얼통신, 릴레이, 적외선센서.md",
     "정리/0402_통신프로토콜.md",
-    "수업_아두이노/7일차-도트매트릭스.md",
     "스터디/UCI – Pedestrians in Traffic 데이터셋 분석.md",
-    "수업/50일차(1105) 잭슨나노 개발환경 구축.md",
     "수업_아두이노/5일차-모터.md",
     "스터디/1차과제.md",
     "스터디",
@@ -218,12 +226,9 @@
     "정리/0401_Jetson Nano 개발환경 구축.md",
     "수업/69일차(1202)- C언어-배열.md",
     "정리/0408_linux.md",
-    "정리/0102_python 메모리 구조.md",
-    "정리/4. 머신러닝(Machine Learning).md",
     "수업_아두이노",
     "정리/Arduino_Mega",
     "정리/새 폴더",
-    "수업/68일차(1201)-c언어.md",
     "스크린샷 2026-11-23 092638.png.~tmp",
     "스크린샷 2026-11-23 092657.png~RF38dad8f4.TMP",
     "스크린샷 2026-11-23 092657.png.~tmp",
