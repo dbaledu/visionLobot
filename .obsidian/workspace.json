@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "수업_아두이노/4일차-PWM,타이머,가변저항.md",
+                "file": "수업_아두이노/기타 소자.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "4일차-PWM,타이머,가변저항"
+              "title": "기타 소자"
             }
           }
         ]
@@ -80,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 267.1000061035156
+    "width": 200
   },
   "right": {
     "id": "753b42f02940f557",
@@ -185,9 +185,13 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "8868ec2bc070afe0",
+  "active": "fe45ad1122120a0f",
   "lastOpenFiles": [
+    "Pasted image 20261216053535.png",
+    "Pasted image 20261216034338.png",
+    "Pasted image 20261216033456.png",
     "수업_아두이노/9일차-로드셀, 와이파이.md",
+    "수업_아두이노/4일차-PWM,타이머,가변저항.md",
     "Pasted image 20261215151955.png",
     "수업_아두이노/3일차-캐릭터LCD, ACD, CdS.md",
     "수업_아두이노/1일차-버튼,LED.md",
@@ -211,20 +215,16 @@
     "수업_아두이노/images/Pasted image 20261214150058.png",
     "수업_아두이노/images/Pasted image 20261214145740.png",
     "수업_아두이노/images/Pasted image 20261214145644.png",
-    "수업_아두이노/images/Pasted image 20261214145608.png",
-    "수업_아두이노/images/Pasted image 20261213003416.png",
     "Arduino_Mega/6일차-UART 시리얼통신, 릴레이, 적외선센서.md",
     "수업_아두이노/images",
     "수업_아두이노/8일차- 자이로_가속도센서, 블루투스 통신.md",
     "수업_아두이노/7일차-도트매트릭스.md",
     "수업_아두이노/6일차-UART 시리얼통신, 릴레이, 적외선센서.md",
     "수업_아두이노/5일차-모터.md",
-    "수업_아두이노/4일차-PWM,타이머,가변저항.md",
     "수업_아두이노/2일차-7세그먼트,ISR.md",
     "수업_아두이노",
     "Arduino_Mega/1일차-버튼,LED.md",
     "5.2 CNN.md",
-    "정리/합성곱(Convolution Operation).md",
     "정리/images",
     "정리",
     "스터디",
