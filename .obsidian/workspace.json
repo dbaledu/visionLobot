@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "수업_아두이노/11일차 메카넘 휠제어.md",
+                "file": "정리/0402_통신프로토콜.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "11일차 메카넘 휠제어"
+              "title": "0402_통신프로토콜"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Serial",
+                "query": "SDA",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -187,29 +187,29 @@
   },
   "active": "8868ec2bc070afe0",
   "lastOpenFiles": [
-    "수업_아두이노/9일차-로드셀, Wi-Fi.md",
-    "수업_아두이노/9일차-로드셀, 와이파이.md",
+    "수업_아두이노/images/Pasted image 20261217124933.png",
+    "수업_아두이노/images/Pasted image 20261217124722.png",
+    "수업_아두이노/images/Pasted image 20261217124333.png",
+    "수업_아두이노/images/Pasted image 20261216165825.png",
+    "수업_아두이노/images/Pasted image 20261216110146.png",
+    "수업_아두이노/images/Pasted image 20261216102719.png",
     "수업_아두이노/11일차 메카넘 휠제어.md",
-    "수업_아두이노/7일차-도트매트릭스.md",
-    "수업_아두이노/images/Pasted image 20261212141539.png",
-    "수업_아두이노/images/Pasted image 20261212152024.png",
-    "수업_아두이노/images/Pasted image 20261212152028.png",
-    "수업_아두이노/images/Pasted image 20261212153044.png",
-    "수업_아두이노/images/Pasted image 20261212153213.png",
-    "수업_아두이노/images/Pasted image 20261212233831.png",
-    "수업_아두이노/images/Pasted image 20261212233842.png",
-    "수업_아두이노/images/Pasted image 20261212234740.png",
-    "수업_아두이노/images/Pasted image 20261213003416.png",
-    "수업_아두이노/images/Pasted image 20261214145608.png",
     "수업_아두이노/10일차-자동차키트.md",
+    "Pasted image 20261217143039.png",
     "수업_아두이노/8일차- 자이로_가속도센서, 블루투스 통신.md",
-    "수업_아두이노/기타 소자.md",
     "수업_아두이노/1일차-버튼,LED.md",
+    "수업_아두이노/9일차-로드셀, Wi-Fi.md",
+    "정리/0401_Jetson Nano 개발환경 구축.md",
+    "수업_아두이노/7일차-도트매트릭스.md",
+    "수업_아두이노/기타 소자.md",
+    "수업_아두이노/images/Pasted image 20261215151955.png",
+    "수업_아두이노/images/Pasted image 20261216053535.png",
+    "수업_아두이노/images/Pasted image 20261216034338.png",
+    "수업_아두이노/images/Pasted image 20261216033456.png",
     "수업_아두이노/4일차-PWM,타이머,가변저항.md",
     "수업_아두이노/3일차-캐릭터LCD, ACD, CdS.md",
     "정리/0403_OpenNI2.md",
     "정리/0402_통신프로토콜.md",
-    "정리/0401_Jetson Nano 개발환경 구축.md",
     "정리/0400_agenda.md",
     "정리/0102_python 메모리 구조.md",
     "정리/0101_수학이론.md",
