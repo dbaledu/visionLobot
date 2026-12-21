@@ -29,6 +29,8 @@ NVIDIA 모델 **P3450**은 **NVIDIA Jetson Nano Developer Kit (4GB 모델)**
 
 ![[jackson02.png]]
 
+![[Pasted image 20261221101758.png]]
+
 ![[jackson03.png]]
 
 #### 보드 주요 구성 요소
