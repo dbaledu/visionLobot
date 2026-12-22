@@ -48,7 +48,7 @@
 
 ```
 AT+CWMODE=1                                   # station 모드
-AT+CWJAP="KB_5G","0537517755"                 # 접속할 공유기 SSID 이름과 패스워드  
+AT+CWJAP="KB","0537517755"                 # 접속할 공유기 SSID 이름과 패스워드  
 AT+CIFSR                                      # 할당받은 IP 확인
 ```
 

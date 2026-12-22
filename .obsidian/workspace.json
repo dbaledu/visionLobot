@@ -1,32 +1,24 @@
 {
   "main": {
-    "id": "24a00a2b5faca051",
+    "id": "5ba84330729f799e",
     "type": "split",
     "children": [
       {
-        "id": "f2ab6cb10223667e",
+        "id": "917e763c5cfed2ef",
         "type": "tabs",
         "children": [
           {
-            "id": "fe45ad1122120a0f",
+            "id": "7034447c60339245",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-<<<<<<< HEAD
-                "file": "수업_아두이노/TCP통신(Wi-Fi).md",
-=======
-                "file": "정리/0402_통신프로토콜.md",
->>>>>>> b13d094050b8516acc0449c56062880ffeebb4be
+                "file": "수업_아두이노/11일차 메카넘 휠제어.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-<<<<<<< HEAD
-              "title": "TCP통신(Wi-Fi)"
-=======
-              "title": "0402_통신프로토콜"
->>>>>>> b13d094050b8516acc0449c56062880ffeebb4be
+              "title": "11일차 메카넘 휠제어"
             }
           }
         ]
@@ -35,15 +27,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "cb519fd2c5e70cd4",
+    "id": "80619c4e5527bd1c",
     "type": "split",
     "children": [
       {
-        "id": "e460dcae794a9acf",
+        "id": "a62057a290ef0a22",
         "type": "tabs",
         "children": [
           {
-            "id": "8868ec2bc070afe0",
+            "id": "a13e385b2e23adec",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -58,16 +50,12 @@
             }
           },
           {
-            "id": "6b66689b55559e67",
+            "id": "406bfc93422c4e09",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
-<<<<<<< HEAD
-                "query": "",
-=======
-                "query": "SDA",
->>>>>>> b13d094050b8516acc0449c56062880ffeebb4be
+                "query": "pyserial",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,11 +67,14 @@
             }
           },
           {
-            "id": "4d764860837858ad",
+            "id": "c3f49335710e0926",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "북마크"
             }
@@ -92,23 +83,23 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 240.28471755981445
   },
   "right": {
-    "id": "753b42f02940f557",
+    "id": "6afeb7375567a0c2",
     "type": "split",
     "children": [
       {
-        "id": "de9b0fb4d0696366",
+        "id": "8347775b15756eae",
         "type": "tabs",
         "children": [
           {
-            "id": "b65fb891049dbd70",
+            "id": "3a23881cbe3f9b75",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "합성곱(Convolution Operation).md",
+                "file": "수업_아두이노/TCP통신(Wi-Fi).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,25 +109,25 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "합성곱(Convolution Operation) 의 백링크"
+              "title": "백링크"
             }
           },
           {
-            "id": "ee99dab6553d45da",
+            "id": "995b9c325f0bc23f",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "합성곱(Convolution Operation).md",
+                "file": "수업_아두이노/TCP통신(Wi-Fi).md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "합성곱(Convolution Operation) 의 나가는 링크"
+              "title": "나가는 링크"
             }
           },
           {
-            "id": "d13f8c5e12782ac2",
+            "id": "65cbcbaf04de6378",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -151,7 +142,7 @@
             }
           },
           {
-            "id": "4f15c2697e5107a7",
+            "id": "b84707ad6bcc6314",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -165,18 +156,18 @@
             }
           },
           {
-            "id": "b8c001429dc0e8aa",
+            "id": "c7030fe012fd4e7b",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "합성곱(Convolution Operation).md",
+                "file": "수업_아두이노/TCP통신(Wi-Fi).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "합성곱(Convolution Operation) 의 개요"
+              "title": "개요"
             }
           }
         ]
@@ -197,77 +188,29 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "fe45ad1122120a0f",
+  "active": "7034447c60339245",
   "lastOpenFiles": [
-<<<<<<< HEAD
-    "수업_아두이노/6일차-UART 시리얼통신, 릴레이, 적외선센서.md",
-    "수업_아두이노/TCP통신(Wi-Fi).md",
-    "수업_아두이노/13일차 리눅스 명령어.md",
+    "수업_아두이노/images/Main@2x.png",
+    "수업_아두이노/images/Pasted image 20261221101758.png",
+    "수업_아두이노/images/Pasted image 20261217143039.png",
+    "스터디/UCI – Pedestrians in Traffic 데이터셋 분석.md",
+    "스터디/1차과제.md",
     "수업_아두이노/8일차- 자이로_가속도센서, 블루투스 통신.md",
-    "수업_아두이노/9일차-로드셀, Wi-Fi.md",
-    "수업_아두이노/11일차 메카넘 휠제어.md",
-    "정리/0402_통신프로토콜.md",
-    "수업_아두이노/12일차 - VNC.md",
-    "Pasted image 20261221121549.png",
-    "수업_아두이노/10일차-자동차키트.md",
-    "수업/50일차(1105) 잭슨나노 개발환경 구축.md",
-    "정리/0401_Jetson Nano 개발환경 구축.md",
-    "Pasted image 20261221101758.png",
-    "Pasted image 20261218113738.png",
-    "Pasted image 20261218114344.png",
-    "수업_아두이노/images/wifi_mode(AP,station,softAP).jpg",
-    "정리/0407_AGV 회피기동 및 경로탐색 알고리즘.md",
-    "수업_아두이노/images/sequence_diggram.png",
-    "Main@2x.png",
-    "수업_아두이노/Main@2x.png",
-    "수업_아두이노/9일차-로드셀, 와이파이.md",
-    "수업_아두이노/7일차-도트매트릭스.md",
-    "수업_아두이노/images/Pasted image 20261212141539.png",
-    "수업_아두이노/images/Pasted image 20261212152024.png",
-    "수업_아두이노/기타 소자.md",
-=======
-    "수업_아두이노/images/Pasted image 20261217124933.png",
-    "수업_아두이노/images/Pasted image 20261217124722.png",
-    "수업_아두이노/images/Pasted image 20261217124333.png",
-    "수업_아두이노/images/Pasted image 20261216165825.png",
-    "수업_아두이노/images/Pasted image 20261216110146.png",
-    "수업_아두이노/images/Pasted image 20261216102719.png",
-    "수업_아두이노/11일차 메카넘 휠제어.md",
-    "수업_아두이노/10일차-자동차키트.md",
-    "Pasted image 20261217143039.png",
-    "수업_아두이노/8일차- 자이로_가속도센서, 블루투스 통신.md",
->>>>>>> b13d094050b8516acc0449c56062880ffeebb4be
-    "수업_아두이노/1일차-버튼,LED.md",
-    "수업_아두이노/9일차-로드셀, Wi-Fi.md",
-    "정리/0401_Jetson Nano 개발환경 구축.md",
-    "수업_아두이노/7일차-도트매트릭스.md",
-    "수업_아두이노/기타 소자.md",
-    "수업_아두이노/images/Pasted image 20261215151955.png",
-    "수업_아두이노/images/Pasted image 20261216053535.png",
-    "수업_아두이노/images/Pasted image 20261216034338.png",
-    "수업_아두이노/images/Pasted image 20261216033456.png",
-    "수업_아두이노/4일차-PWM,타이머,가변저항.md",
+    "정리/0501.C언어메모리구조.md",
+    "정리/01.C언어메모리구조.md",
     "수업_아두이노/3일차-캐릭터LCD, ACD, CdS.md",
-    "정리/0403_OpenNI2.md",
-<<<<<<< HEAD
-=======
-    "정리/0402_통신프로토콜.md",
->>>>>>> b13d094050b8516acc0449c56062880ffeebb4be
-    "정리/0400_agenda.md",
-    "정리/0102_python 메모리 구조.md",
-    "정리/0101_수학이론.md",
-    "정리/5. 딥러닝(Deep Learning).md",
-    "정리/4. 머신러닝(Machine Learning).md",
-    "정리/3. OPenCV.md",
-    "수업_아두이노/images",
-    "수업_아두이노",
-    "정리/images",
-    "정리",
-    "스터디",
-    "수업/images",
-    "수업",
-    "Arduino_Mega",
-    "무제",
-    "images"
+    "수업_아두이노/TCP통신(Wi-Fi).md",
+    "수업_아두이노/14일차-개발환경 구축.md",
+    "수업_아두이노/13일차 리눅스 명령어.md",
+    "수업_아두이노/images/Pasted image 20261222141139.png",
+    "수업_아두이노/images/Pasted image 20261222141118.png",
+    "수업_아두이노/10일차-자동차키트.md",
+    "수업_아두이노/images/Pasted image 20261222105518.png",
+    "수업_아두이노/images/Pasted image 20261222104650.png",
+    "수업_아두이노/images/Pasted image 20261222104615.png",
+    "수업_아두이노/images/Pasted image 20261222103655.png",
+    "수업_아두이노/12일차 - VNC.md",
+    "정리/0401_Jetson Nano 개발환경 구축.md",
+    "수업_아두이노/9일차-로드셀, Wi-Fi.md"
   ]
 }
