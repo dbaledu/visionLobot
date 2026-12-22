@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "수업_아두이노/와이파이.md",
+                "file": "수업_아두이노/I2C 통신.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "와이파이"
+              "title": "I2C 통신"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "SDA",
+                "query": "mpu6050",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -80,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 272.11600494384766
   },
   "right": {
     "id": "753b42f02940f557",
@@ -185,27 +185,28 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "8868ec2bc070afe0",
+  "active": "fe45ad1122120a0f",
   "lastOpenFiles": [
+    "Pasted image 20261222005644.png",
+    "Pasted image 20261222005431.png",
+    "수업_아두이노/와이파이.md",
+    "수업_아두이노/I2C 통신.md",
+    "수업_아두이노/8일차- 자이로_가속도센서, 블루투스 통신.md",
+    "수업_아두이노/TCP통신(Wi-Fi).md",
     "수업_아두이노/images/wifi_mode(AP,station,softAP).jpg",
     "수업_아두이노/images/sequence_diggram.png",
-    "수업_아두이노/TCP통신(Wi-Fi).md",
     "수업_아두이노/13일차 리눅스 명령어.md",
     "수업_아두이노/12일차 - VNC.md",
     "Pasted image 20261221121549.png",
     "Pasted image 20261221101758.png",
     "Main@2x.png",
     "정리/0402_통신프로토콜.md",
-    "수업_아두이노/와이파이.md",
     "수업_아두이노/images/Pasted image 20261217124933.png",
     "수업_아두이노/images/Pasted image 20261217124722.png",
     "수업_아두이노/images/Pasted image 20261217124333.png",
     "수업_아두이노/images/Pasted image 20261216165825.png",
-    "수업_아두이노/images/Pasted image 20261216110146.png",
-    "수업_아두이노/images/Pasted image 20261216102719.png",
     "수업_아두이노/11일차 메카넘 휠제어.md",
     "수업_아두이노/10일차-자동차키트.md",
-    "수업_아두이노/8일차- 자이로_가속도센서, 블루투스 통신.md",
     "수업_아두이노/1일차-버튼,LED.md",
     "수업_아두이노/9일차-로드셀, Wi-Fi.md",
     "정리/0401_Jetson Nano 개발환경 구축.md",
@@ -222,7 +223,6 @@
     "정리/3. OPenCV.md",
     "정리/3-1 OpenCV 커리큘럼.md",
     "정리/2.2 시각화 라이브러리 =====.md",
-    "정리/2. Python.md",
     "수업_아두이노/images",
     "수업_아두이노",
     "정리/images",
