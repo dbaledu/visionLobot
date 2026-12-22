@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "a7c736fcd676b762",
+        "id": "34736279979cdc94",
         "type": "tabs",
         "children": [
           {
-            "id": "686ad580627b476f",
+            "id": "d2ae56c78484be8b",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -183,6 +183,7 @@
   },
   "active": "8868ec2bc070afe0",
   "lastOpenFiles": [
+    "무제.md",
     "수업_아두이노/images/Pasted image 20261222005431.png",
     "수업_아두이노/I2C 통신.md",
     "정리/images/적외선 거리 측정 원리 인포그래픽.png",
@@ -194,7 +195,6 @@
     "정리/images/scikit-learn의cheat-sheeet.png",
     "정리/images/Pasted image 20261208142431.png",
     "정리/images/Pasted image 20261207161553.png",
-    "정리/images/Pasted image 20261207152245.png",
     "정리/합성곱(Convolution Operation).md",
     "정리/한글 자음 + 한자키 특수문자 목록.md",
     "정리/경량화.md",
