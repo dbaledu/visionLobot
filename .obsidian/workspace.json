@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "f2ab6cb10223667e",
+        "id": "a7c736fcd676b762",
         "type": "tabs",
         "children": [
           {
-            "id": "fe45ad1122120a0f",
+            "id": "686ad580627b476f",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -183,6 +183,8 @@
   },
   "active": "8868ec2bc070afe0",
   "lastOpenFiles": [
+    "수업_아두이노/images/Pasted image 20261222005431.png",
+    "수업_아두이노/I2C 통신.md",
     "정리/images/적외선 거리 측정 원리 인포그래픽.png",
     "정리/images/스크린샷 2026-11-23 092657.png",
     "정리/images/스크린샷 2026-11-23 092638.png",
@@ -193,7 +195,6 @@
     "정리/images/Pasted image 20261208142431.png",
     "정리/images/Pasted image 20261207161553.png",
     "정리/images/Pasted image 20261207152245.png",
-    "정리/images/Pasted image 20261207103111.png",
     "정리/합성곱(Convolution Operation).md",
     "정리/한글 자음 + 한자키 특수문자 목록.md",
     "정리/경량화.md",
@@ -219,7 +220,6 @@
     "정리/0407_AGV 회피기동 및 경로탐색 알고리즘.md",
     "정리/0406_프로세스, 스레드 관리.md",
     "정리/0407 리소스 정리.md",
-    "정리/0405_Astra.md",
     "정리",
     "스터디",
     "수업_아두이노/images",
